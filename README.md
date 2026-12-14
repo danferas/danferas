@@ -2,67 +2,69 @@
 
 ### 📊 Estudante de Análise de Dados
 
-Estou construindo minha trajetória na área de Tecnologia, desenvolvendo conhecimentos em programação, análise e interpretação de dados.
+Sou estudante de Análise de Dados e estou construindo minha trajetória na área de Tecnologia, desenvolvendo conhecimentos em análise, organização, interpretação e visualização de dados.
 
-Tenho interesse em transformar dados em informações úteis e explorar como a análise de dados pode contribuir para diferentes áreas, especialmente a saúde.
+Tenho interesse em transformar dados em informações relevantes, utilizando ferramentas que auxiliam na análise e na tomada de decisões. Atualmente, meus principais interesses são **Banco de Dados, SQL e Power BI**.
 
 ---
 
 ### 🛠️ Tecnologias e ferramentas
 
-**Linguagens de programação**
+**Análise e visualização de dados**
+
+![Power BI](https://img.shields.io/badge/Power_BI-800000?style=for-the-badge&logo=powerbi&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-8B0000?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![Google Sheets](https://img.shields.io/badge/Google_Sheets-A52A2A?style=for-the-badge&logo=googlesheets&logoColor=white)
+
+**Programação e análise de dados**
 
 ![Python](https://img.shields.io/badge/Python-800000?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-8B0000?style=for-the-badge&logo=javascript&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-8B0000?style=for-the-badge&logo=pandas&logoColor=white)
+![Google Colab](https://img.shields.io/badge/Google_Colab-A52A2A?style=for-the-badge&logo=googlecolab&logoColor=white)
 
-**Banco de dados**
+**Banco de Dados**
 
-![SQL](https://img.shields.io/badge/SQL-A52A2A?style=for-the-badge&logo=databricks&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-800000?style=for-the-badge&logo=postgresql&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-800000?style=for-the-badge&logo=databricks&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-8B0000?style=for-the-badge&logo=mysql&logoColor=white)
 
 **Desenvolvimento e versionamento**
 
-![Node.js](https://img.shields.io/badge/Node.js-8B0000?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-A52A2A?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-800000?style=for-the-badge&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-8B0000?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-
-**Outras ferramentas**
-
-![Google Colab](https://img.shields.io/badge/Google_Colab-A52A2A?style=for-the-badge&logo=googlecolab&logoColor=white)
-![Google Sheets](https://img.shields.io/badge/Google_Sheets-800000?style=for-the-badge&logo=googlesheets&logoColor=white)
-![Draw.io](https://img.shields.io/badge/Draw.io-8B0000?style=for-the-badge&logo=diagramsdotnet&logoColor=white)
 
 ---
 
 ### 📚 Atualmente aprendendo
 
 - Análise e interpretação de dados.
-- Python e manipulação de dados.
-- SQL e banco de dados.
-- Visualização de dados.
-- Lógica de programação.
+- SQL e consultas em bancos de dados relacionais.
+- Python e manipulação de dados com Pandas.
+- Power BI e desenvolvimento de dashboards.
+- Organização e modelagem de dados.
+- Visualização de dados e apresentação de resultados.
+
+---
 
 ### 🎯 Minha jornada
 
-Atualmente, participo do Bootcamp de Análise de Dados da Generation Brasil, onde desenvolvo conhecimentos técnicos e habilidades para ingressar no mercado de tecnologia.
+Atualmente, participo do **Bootcamp de Análise de Dados da Generation Brasil**, onde desenvolvo conhecimentos técnicos e habilidades voltadas para a área de dados.
 
-Também trago uma experiência anterior na área da Enfermagem, que despertou meu interesse em explorar a conexão entre saúde e dados.
+Durante essa jornada, tenho trabalhado com Python, SQL, Excel, Power BI e outras ferramentas, desenvolvendo atividades práticas e projetos que envolvem organização, análise e visualização de dados.
 
-### 📁 Projetos
+Minha formação anterior em Enfermagem também despertou meu interesse pela aplicação da tecnologia e da análise de dados em diferentes áreas, especialmente na saúde.
 
-Aqui compartilho meus estudos, exercícios e projetos desenvolvidos durante minha jornada de aprendizado.
+---
 
-**🏥 Projeto Postinho de Saúde**
+### 📁 Projetos e estudos
 
-Projeto desenvolvido durante o bootcamp, com uma proposta de trabalhar dados fictícios relacionados à rotina de um posto de saúde.
+Neste GitHub, compartilho meus estudos, exercícios e projetos desenvolvidos durante minha trajetória de aprendizado em Tecnologia e Análise de Dados.
 
-**Ferramentas utilizadas:**
-- Python
-- Google Colab
-- Google Sheets
-- gspread
-- Faker
+**🏥 [Projeto Posto de Saúde]([https://github.com/danferas/posto-de-saude](https://github.com/danferas/posto-de-saude))**
+
+Projeto integrador desenvolvido durante o Bootcamp de Análise de Dados, utilizando uma base de dados fictícia para simular informações relacionadas à rotina de um posto de saúde.
+
+**Ferramentas:** Python, SQL, MySQL, Excel e Power BI.
 
 ---
 
